@@ -1,0 +1,7 @@
+Expenses:
+food: 300
+transport: 400
+others: 500
+entertain: 200
+rent: 100
+House: 300
